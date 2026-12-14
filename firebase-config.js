@@ -5,10 +5,10 @@
   Finché apiKey contiene INCOLLA, l'app parte in modalità locale (dati solo su questo dispositivo).
 */
 window.FIREBASE_CONFIG = {
-  apiKey: "INCOLLA_QUI_LA_apiKey",
+  apiKey: "AIzaSyCWXr6gnj3Ij3BXpXDPLAq5yUPHa6ZwuUQ",
   authDomain: "scanprezzi.firebaseapp.com",
   projectId: "scanprezzi",
-  storageBucket: "INCOLLA_QUI_SE_PRESENTE",
-  messagingSenderId: "INCOLLA_QUI",
-  appId: "INCOLLA_QUI"
+  storageBucket: "scanprezzi.firebasestorage.app",
+  messagingSenderId: "184587803602",
+  appId: "1:184587803602:web:a7ac98e682d933a0d9060b"
 };
